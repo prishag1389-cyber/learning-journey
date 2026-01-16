@@ -5,3 +5,5 @@
 - Set up a professional development environment using VS Code and Git.
 - Practice writing clear commit messages and maintaining organized repositories.
 - Track my learning progress and technical growth throughout this program.
+- Build confidence using Git and GitHub through consistent hands-on practice.
+
