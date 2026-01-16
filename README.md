@@ -1,4 +1,4 @@
-# Learning Goals
+# Learning Goals!
 
 - Learn the fundamentals of Git, including repositories, commits, branches, and version control workflows.
 - Understand how to use GitHub for collaboration, pull requests, and project management.
